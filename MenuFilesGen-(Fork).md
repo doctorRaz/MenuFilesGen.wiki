@@ -1,6 +1,4 @@
-Welcome to the MenuFilesGen wiki!
-
-# MenuFilesGen (Fork)
+# Что нового?
 
 ***
 1. Добавлена возможность генерации классического меню не только в корень `[\menu\AddonName]`, но и как подменю для приложения `[\menu\AppName\AddonName]`
@@ -34,3 +32,5 @@ Welcome to the MenuFilesGen wiki!
 
 ---
 # Текст не закончен, будет дополняться
+
+## тест
