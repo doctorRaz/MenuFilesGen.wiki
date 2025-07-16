@@ -29,6 +29,8 @@ Welcome to the MenuFilesGen wiki!
   	- если поле `IconName` пустое, то в `ResourceDllName` может быть заполнено именем иконки в формате *.ico или *.bmp с относительным путем
 	 - если оба поля пустые, то в`BitmapDll=sicoms\CommandName.ico` (CommandName то что пропишется в intername), для комад показа панелей иконки не прописываются.
 1. Шаблон Excel переработан, см. [example](https://github.com/doctorRaz/MenuFilesGen/tree/main/example)
+2. Добавлена секция `[\\Accelerators]`, прописываются горячие клавиши
+
 
 ---
 Текст не закончен, будет дополняться
