@@ -53,8 +53,8 @@
 |DispName|Тип линий по блоку|Имя команды, как оно будет показываться в меню||
 |InterName|-drz-block-Linetype-ByBlock|Внутреннее имя команды, как оно определено в dll / nrx / lsp||
 |StatusText|Тип линий примитивов по слою|Описание команды, показываемое в качестве всплывающей подсказки||
-|PanelName|Свойства примитивов|Имя панели/подменю||
-|RibbonSize|LargeWithText|Размер кнопки на ленте. None - кнопки не будет||
+|PanelName|Свойства примитивов|Имя панели<br>подменю<br/> группы ленты|<img width="211" height="205" alt="image" src="https://github.com/user-attachments/assets/9d8c28a3-0e94-4776-b043-1b2eff86b94e" />|
+|RibbonSize|LargeWithText|Размер кнопки на ленте. <br>None - кнопки не будет<br/>|<img width="124" height="100" alt="image" src="https://github.com/user-attachments/assets/e33fda9f-6685-4fbd-ad81-257931c82375" />|
 
 ### Дополнительные 
 <details><summary> Описание необязательных полей шаблона </summary>
@@ -62,20 +62,20 @@
 
 Параметр|Пример|Описание|Комментарий|
 ------|---|---|---|
-RibbonSplitButtonName|Панель|Название сплитера ленты, если пусто иконки не будут прятаться под сплитер||
-DontTake|ИСКЛЮЧИТЬ ДОБАВИТЬ|Не регистрировать команду, эта строка будет пропущена если значение ИСКЛЮЧИТЬ||
-HideCommand|ИСКЛЮЧИТЬ ДОБАВИТЬ|Команду зарегистрировать, но не показывать в интерфейсе, если ИСКЛЮЧИТЬ||
-ResourceDllName|newbtns.dll constr-50.ico test.bmp|Имя ресурсной dll. Обязательно, если установлен IconName, либо название иконки||
+RibbonSplitButtonName|Порядок|Название сплитера ленты, если пусто иконки не будут прятаться под сплитер|<img width="204" height="113" alt="image" src="https://github.com/user-attachments/assets/c53f2199-6468-45f9-9a50-278272b2f055" />|
+DontTake|ИСКЛЮЧИТЬ <br>ДОБАВИТЬ<br/>|Не регистрировать команду, эта строка будет пропущена если значение ИСКЛЮЧИТЬ||
+HideCommand|ИСКЛЮЧИТЬ <br>ДОБАВИТЬ<br/>|Команду зарегистрировать, но не показывать в интерфейсе, если ИСКЛЮЧИТЬ||
+ResourceDllName|newbtns.dll <br>constr-50.ico<br/> test.bmp |Если установлен IconName то имя ресурсной dll<br>иначе - название иконки<br/>|если ResourceDllName и IconName пусто, то по умолчанию пропишется иконка <br>icons\cmd_intername.ico<br/>   |
 IconName|BEDIT|Название иконки, из ресурсной dll, только если в ResourceDllName имя библиотеки, иначе ничего||
-AppName|drzTools|Приложение, может быть пустым, иначе верхний уровень меню||
-AddonName|blockFix|Аддон, может быть пустым, иначе подменю под главным меню||
+AppName|App|Приложение, может быть пустым, иначе верхний уровень меню называется по имени <br>-*.xls вкладки Excel<br/>- *.csv, *.tsv, *.txt  по имени файла|<img width="227" height="119" alt="image" src="https://github.com/user-attachments/assets/571b2281-4f96-4dcb-bf3d-ed1cbc6b5295" />|
+AddonName|Addon|Аддон, может быть пустым, иначе подменю под главным меню|<img width="230" height="122" alt="image" src="https://github.com/user-attachments/assets/3057b7b8-b753-4a3c-8a62-748a3b4cad28" />|
 LocalName|блок_почистить|Локализованное имя команды||
 RealCommandName|shell_exec|Реальное имя команды||
 Keyword|open,https://doctorraz.blogspot.com|Ключевое слово||
 weight|число|Вес команды, по умолчанию 10||
-cmdtype|число 0 или 1|Контекст выполнения команды, по умолчанию 1-контекст документа, если 0-контекст приложения||
+cmdtype|1 <br>0<br/>|Контекст выполнения команды, по умолчанию <br>1-контекст документа<br/> 0-контекст приложения||
 ToolTipText|текст|Всплывающая подсказка||
-Accelerators|Alt+Q|Горячие клавиши||
+Accelerators|Alt+Q|Горячие клавиши|<img width="246" height="81" alt="image" src="https://github.com/user-attachments/assets/4b017d42-8c5f-4ae7-920b-75a888114a1a" />|
 VirtualPanel|-|Виртуальная панель.  Не используется||
 Separator|-|Разделитель. Не используется||
 </p>
