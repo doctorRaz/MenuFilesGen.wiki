@@ -1,7 +1,7 @@
 **Генератор файлов меню и ленты (.cfg & .cuix) для nanoCAD на основе таблицы xls с описанием команд**
  
 > [!IMPORTANT]
-Прежде чем читать дальше, рекомендую прочитать статью от разработчиков [MenuFilesGen](https://dzen.ru/a/ZWA3t4qMPmYrDlzz?share_to=link)
+Прежде чем читать дальше, рекомендую ознакомиться со статьей от разработчиков [MenuFilesGen](https://dzen.ru/a/ZWA3t4qMPmYrDlzz?share_to=link)
 
 [1. Menu Files Gen (Fork) что нового](1.-MenuFilesGen-(Fork))
 
