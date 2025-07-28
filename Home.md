@@ -1,11 +1,13 @@
 **Генератор файлов меню и ленты (.cfg & .cuix) для nanoCAD на основе таблицы xls с описанием команд**
  
+> [!IMPORTANT]
+Прежде чем читать дальше, рекомендую прочитать статью от разработчиков [MenuFilesGen](https://dzen.ru/a/ZWA3t4qMPmYrDlzz?share_to=link)
 
-[1. Menu Files Gen (Fork) что нового](https://github.com/doctorRaz/MenuFilesGen/wiki/1.-MenuFilesGen-(Fork))
+[1. Menu Files Gen (Fork) что нового](1.-MenuFilesGen-(Fork))
 
-[2. User Guide (быстрый старт)](https://github.com/doctorRaz/MenuFilesGen/wiki/2.-User-Guide)
+[2. User Guide (быстрый старт)](2.-User-Guide)
 
-[3. Принцип формирования меню](https://github.com/doctorRaz/MenuFilesGen/wiki/3.-Принцип-формирования-меню)
+[3. Принцип формирования меню](3.-Принцип-формирования-меню)
 
-[4. Feature ](https://github.com/doctorRaz/MenuFilesGen/wiki/4.-Feature)
+[4. Автоматизация генерации меню ](4.-Автоматизация-генерации-меню)
  
